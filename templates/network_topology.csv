@@ -1,0 +1,2 @@
+Device_ID,Site_ID,Device_Role,Make / Model,Rack / Location,Management_IP,VLAN_ID,Subnet_CIDR,Gateway_IP,DNS_Servers,PoE_Budget_W,Port_Mapping / Uplink,WAN / ISP_Type,Notes
+SW-001 [Example],SITE-001,PoE Switch,Ubiquiti USW-24-POE,Guardhouse Rack 1,192.168.20.2,20,192.168.20.0/24,192.168.20.1,"1.1.1.1, 8.8.8.8",95,P1-16: Cams | SFP1 -> Core RTR,Fiber,UPS backed (1500VA)

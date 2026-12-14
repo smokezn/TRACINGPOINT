@@ -1,0 +1,2 @@
+Cam_ID,Site_ID,Camera_Name / Label,Zone / Area,Camera_Type,Make / Model,Serial_Number,MAC_Address,IP_Address,Resolution_MP,Lens_mm,FOV_Deg,Mount_Height_m,Power_Source,Status,Install_Date,Notes
+CAM-001 [Example],SITE-001,Main Gate Entry,Perimeter South,Bullet,Hikvision DS-2CD2T87G2-L,SN-EX-000123,AA:BB:CC:11:22:33,192.168.20.101,8MP / 4K,4mm,88,3.5,PoE (802.3af),Online,2026-12-01,ColorVu night mode enabled
