@@ -1,0 +1,2 @@
+Ticket_ID,Date_Logged,Site_ID,Cam_or_Device_ID,Issue_Category,Priority,Reported_By,Status,Assigned_Tech,Date_Resolved,Resolution_Notes
+TKT-001 [Example],2026-12-10,SITE-001,CAM-001,Focus / Dirty Lens,Low,Site Guard,Resolved,Tech A,2026-12-11,Cleaned dome housing and checked IR ring

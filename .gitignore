@@ -1,0 +1,22 @@
+# Excel & Office temporary lock files
+~$*.xlsx
+~$*.docx
+~$*.xlsm
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+
+# Sensitive local files (never commit credentials or keys)
+*.env
+*.key
+*.pem
+*.ovpn
+secrets.*
+credentials.*

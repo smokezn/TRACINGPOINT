@@ -1,0 +1,2 @@
+Layout_Ref,Site_ID,Cam_ID,Floor / Level,Grid_X_%,Grid_Y_%,Aim_Bearing_Deg,Target_Coverage_Zone,Detect_Range_m,Cable_Type,Cable_Run_m,Conduit / Pathway,Blind_Spots / Obstructions,Floorplan_File_Ref
+LYT-001 [Example],SITE-001,CAM-001,Ground / Perimeter,25,80,180,Main Vehicle Gate & Boom,25,Cat6 UTP,42,Galvanized Conduit,Tree canopy on east edge,site001_ground_plan.pdf

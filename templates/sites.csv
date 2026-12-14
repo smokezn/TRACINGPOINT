@@ -1,0 +1,2 @@
+Site_ID,Site_Name,Client / Org,Physical_Address / GPS,Site_Contact,Contact_Phone / Email,NVR / VMS_Model,NVR_IP_Address,Subnet / Gateway,Storage_TB,Retention_Days,Remote_Access,Site_Status,Notes / Vault_Ref
+SITE-001 [Example],Hillcrest Logistics Yard,Example Logistics Ltd,"-29.7812, 30.7654",J. Smith,+27 31 000 0000,Hikvision DS-7732NI-M4,192.168.20.10,192.168.20.1/24,16,30,VPN,Active,Credentials stored in Password Vault #TP-01
